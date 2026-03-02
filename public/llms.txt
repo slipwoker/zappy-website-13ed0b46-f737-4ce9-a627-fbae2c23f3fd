@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+מחפשים צמיגים חסכוניים בדלק במחיר הוגן? כושי מציעה מבחר ענק של צמיגים לכל סוגי הרכב עם שירות מקצועי ומהיר. בואו להתרשם!
+
+### שירותים
+https://example.com/services
+שירותי החלפת צמיגים לרכב במחיר הוגן! צמיגים לרכבי שטח, מכוניות פרטיות ומסחריות. טכנאים מנוסים, ציוד מתקדם וזמינות מיידית.
+
+### אודות
+https://example.com/about
+כושי היא המומחית שלכם לצמיגים בישראל! ניסיון רב שנים, מחירים הוגנים ושירות אישי. גלו למה אלפי לקוחות בוטחים בנו לכל צרכי הצמיגים שלהם.
+
+### צור קשר
+https://example.com/contact
+צריכים ייעוץ או הצעת מחיר לצמיגים? צוות המומחים של כושי כאן בשבילכם! צרו קשר עכשיו לשירות מהיר, מחירים הוגנים וטיפול אישי בכל פנייה.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
